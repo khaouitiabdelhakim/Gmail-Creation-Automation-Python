@@ -22,7 +22,7 @@ This script allows you to automate the creation of Gmail accounts using the Sele
 
 - Python 3.x
 - ChromeDriver - [Download ChromeDriver](https://sites.google.com/chromium.org/driver/)
-- Selenium library - Install using `pip install selenium`
+- Python dependencies listed in `requirements.txt` (install with `pip install -r requirements.txt`)
 
 ## Usage
 
@@ -34,10 +34,10 @@ This script allows you to automate the creation of Gmail accounts using the Sele
 
 2. Download the ChromeDriver executable and place it in the repository directory.
 
-3. Install the required libraries:
+3. Install the required libraries (this will install both `selenium` and `unidecode`):
 
    ```
-   pip install selenium
+   pip install -r requirements.txt
    ```
 
 4. Open the script (`gmail_automation.py`) and update the `your_first_name`, `your_last_name`, `your_username`, `your_birthday`, `your_gender`, and `your_password` variables with your desired account details.
